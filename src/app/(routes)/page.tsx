@@ -39,7 +39,7 @@ const actions: ActionButton[] = [
   },
   {
     text: "GitHub repository",
-    href: "https://github.com/carlfremault/packyourbag",
+    href: "https://github.com/carlfremault/pack-your-bag",
     logo: <RxGithubLogo size={20} className="me-2" />,
   },
 ];
